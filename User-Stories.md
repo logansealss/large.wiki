@@ -36,6 +36,68 @@
         - I can click on a Demo User button to log me in and allow me access as a normal user.
             - So that I can test the site's features and functionality without needing to stop and enter credentials.
 
-# Articles
+# Posts
 
-## 
+## Create a Post
+
+* As a logged in user, I want to be able to make a new Post.
+    * When I'm on the /new-post page: 
+        * I can write a new Post.
+            * So that I can share my thoughts with the world.
+
+## Viewing Posts
+
+* As a logged in or logged out user, I want to be able to view recent Posts.
+    * When I'm on the home page: 
+        * I can view recent Posts.
+            * So that I can find new, interesting Posts.
+
+* As a logged in or logged out user, I want to be able to view a specific post and its associated info.
+    * When I'm on /posts/:id page: 
+        * I can view the Post, as well as the associated Responses and Claps.
+            * So that I can read and interact with a Post.
+
+## Updating Posts
+
+* As a logged in user, I want to be able to edit my Posts by clicking an edit button associated with the Post.
+    * When I'm on the /posts/:id page: 
+        * I can click "Edit" to make permanent changes to the Post.
+            * So that I can update or fix any errors I make in my Posts.
+
+## Deleting Posts
+
+* As a logged in user, I want to be able to delete my Posts by clicking a delete button associated with the Post.
+    * When I'm on the /posts/:id page: 
+        * I can click "Delete" to permanently delete a Post.
+            * So that I can easily cleanse my thoughts from the internet.
+
+# Responses
+
+## Create a Response
+
+* As a logged in user, I want to be able to make a new Response.
+    * When I'm on /posts/:id page: 
+        * I can write a new Response.
+            * So that I can share my opinion about the Post.
+
+## Viewing Responses
+
+* As a logged in or logged out user, I want to be able to view Responses to a Post.
+    * When I'm on the /posts/:id page 
+        * I can view Responses to the Post.
+            * So that I can see what other users think about the Post.
+
+## Updating Responses
+
+* As a logged in user, I want to be able to edit my Responses by clicking an edit button associated with the Response.
+    * When I'm on the /posts/:id page: 
+        * I can click "Edit" to make permanent changes to my Response.
+            * So that I can update or fix any errors I make in my Response.
+
+## Deleting Responses
+
+* As a logged in user, I want to be able to delete my Responses by clicking a delete button associated with the Response.
+    * When I'm on the /posts/:id page: 
+        * I can click "Delete" to permanently delete a Response.
+            * So that I can easily remove my opinions about the Post.
+
