@@ -9,15 +9,15 @@ Large, a publishing platform for blog posts, allows users to share and interact 
 - Existing users can log in to their account.
 - Users can log out of their account.
 
-## Articles
+## Posts
 
-- A logged in user can submit articles with pictures.
-- A logged in user can edit or delete their articles.
-- All users can view articles.
+- A logged in user can submit posts with pictures.
+- A logged in user can edit or delete their posts.
+- All users can view posts.
 
 ## Responses
 
-- A logged in user can submit responses to articles.
+- A logged in user can submit responses to posts.
 - A logged in user can edit or delete their responses.
 - All users can view responses.
 
@@ -25,9 +25,9 @@ Large, a publishing platform for blog posts, allows users to share and interact 
 
 ## Claps
 
-- A logged in user can add claps to an article.
-- A logged in user can change the number of claps they give or remove their claps.
-- All users can view the number of claps for an article.
+- A logged in user can add claps to a post.
+- A logged in user can change the number of claps they give to a post or remove their claps from a post.
+- All users can view the number of claps for a post.
 
 ## Followers
 
@@ -38,10 +38,10 @@ Large, a publishing platform for blog posts, allows users to share and interact 
 
 ## Tags
 
-- A logged in user can add tags to or remove tags from their articles.
-- All users can use tags to find an article with the tag.
-- All users can view the tags associated with an article.
+- A logged in user can add tags to or remove tags from their posts.
+- All users can use tags to find a post with the tag.
+- All users can view the tags associated with a post.
 
 ## Search
 
-- All users can search for articles using the titles and tags.
+- All users can search for posts using the titles and tags.
