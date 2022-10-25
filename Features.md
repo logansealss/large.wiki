@@ -11,7 +11,7 @@ Large, a publishing platform for blog posts, allows users to share and interact 
 
 ## Posts
 
-- A logged in user can submit posts with pictures.
+- A logged in user can submit posts with a preview picture.
 - A logged in user can edit or delete their posts.
 - All users can view posts.
 
