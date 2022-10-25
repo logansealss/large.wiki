@@ -12,7 +12,7 @@ Short descriptions of the intentions behind each app feature.
 
 A picture of the database schema.
 
-## [Wireframes](https://github.com/logansealss/large/wiki/Database-Schema)
+## [Wireframes](https://github.com/logansealss/large/wiki/Wireframes)
 
 Wireframes used to create the site.
 
