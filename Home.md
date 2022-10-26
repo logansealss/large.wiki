@@ -14,6 +14,8 @@ A picture of the database schema.
 
 ## [Backend API Routes](https://github.com/logansealss/large/wiki/Backend-API-Routes)
 
+Routes used to interact with the database.
+
 ## [Wireframes](https://github.com/logansealss/large/wiki/Wireframes)
 
 Wireframes used to create the site.
