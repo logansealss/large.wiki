@@ -21,13 +21,13 @@ Large, a publishing platform for blog posts, allows users to share and interact 
 - A logged in user can edit or delete their responses.
 - All users can view responses.
 
-# Future Features
-
 ## Claps
 
-- A logged in user can add claps to a post.
-- A logged in user can change the number of claps they give to a post or remove their claps from a post.
-- All users can view the number of claps for a post.
+- A logged in user can add up to 50 claps to a post.
+- A logged in user can remove their claps from a post.
+- All users can view the number of claps for a post and who has clapped for a post.
+
+# Future Features
 
 ## Followers
 
